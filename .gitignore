@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+qa/
+qa-*/
+audit/shots-tmp/
+*.log
+.env*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+assets-original/
+audit/

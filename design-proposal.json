@@ -1,0 +1,13 @@
+{
+  "site": "reviveandpilates",
+  "industry": "pilates-studio",
+  "style": { "primary": "#11 Dark Luxury", "supporting": ["#46 Tactile / Textural"], "layout": ["#27 Bento Grid", "#64 Full-Bleed Image"], "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven"] },
+  "fonts": ["Bebas Neue"],
+  "palette": ["#0b0b0c", "#f494d1"],
+  "hero": "concrete-textured headline tile with kinetic three-line Bebas headline beside a slow crossfading portrait photo tile, pink class-name marquee band underneath, all on 5px black seams",
+  "sections": ["bento hero + marquee band", "bento studio facts with reformer line drawing", "hover format switcher list + stage + pink copy strip", "photo + vertical review columns", "brother-studio split with six service tiles", "photo + stacked studio tiles + pink CTA", "compact footer"],
+  "motifs": ["pink plus from the R+P logo", "reformer line drawing that draws itself", "site's own concrete textures"],
+  "components": ["FormatSwitcher", "ReviewColumns", "PartnerTabs", "MomenceSchedule", "HeroFade", "Marquee"],
+  "header": "non-sticky, pink WhatsApp top bar, R+P logo left, menu right, pink book pill",
+  "footer": "single compact band on black, REVIVE+PILATES logo, menu, studios, social"
+}
